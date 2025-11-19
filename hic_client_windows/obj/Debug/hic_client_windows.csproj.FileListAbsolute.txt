@@ -1,0 +1,9 @@
+C:\Users\wangmengfan\RiderProjects\hic_client_windows\hic_client_windows\bin\Debug\hic_client_windows.exe.config
+C:\Users\wangmengfan\RiderProjects\hic_client_windows\hic_client_windows\bin\Debug\hic_client_windows.exe
+C:\Users\wangmengfan\RiderProjects\hic_client_windows\hic_client_windows\bin\Debug\hic_client_windows.pdb
+C:\Users\wangmengfan\RiderProjects\hic_client_windows\hic_client_windows\obj\Debug\hic_client_windows.csproj.AssemblyReference.cache
+C:\Users\wangmengfan\RiderProjects\hic_client_windows\hic_client_windows\obj\Debug\hic_client_windows.Properties.Resources.resources
+C:\Users\wangmengfan\RiderProjects\hic_client_windows\hic_client_windows\obj\Debug\hic_client_windows.csproj.GenerateResource.cache
+C:\Users\wangmengfan\RiderProjects\hic_client_windows\hic_client_windows\obj\Debug\hic_client_windows.csproj.CoreCompileInputs.cache
+C:\Users\wangmengfan\RiderProjects\hic_client_windows\hic_client_windows\obj\Debug\hic_client_windows.exe
+C:\Users\wangmengfan\RiderProjects\hic_client_windows\hic_client_windows\obj\Debug\hic_client_windows.pdb

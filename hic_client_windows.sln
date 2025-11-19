@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "hic_client_windows", "hic_client_windows\hic_client_windows.csproj", "{A13461D9-B3E3-4FCF-8E0C-78AAA9FCEDA0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A13461D9-B3E3-4FCF-8E0C-78AAA9FCEDA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A13461D9-B3E3-4FCF-8E0C-78AAA9FCEDA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A13461D9-B3E3-4FCF-8E0C-78AAA9FCEDA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A13461D9-B3E3-4FCF-8E0C-78AAA9FCEDA0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
